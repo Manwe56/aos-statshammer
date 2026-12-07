@@ -5,6 +5,8 @@ import { useDispatch, useSelector } from 'react-redux';
 import { configStore } from 'store/slices';
 import type { IStore } from 'types/store';
 
+import BattletomeRepository from './BattletomeRepository';
+
 const useStyles = makeStyles((theme) => ({
   root: {
     padding: theme.spacing(2),
@@ -47,6 +49,11 @@ const Settings = () => {
             )}
             label="Display desktop graphs as list (instead of tabs)"
           />
+        </CardContent>
+      </Card>
+      <Card className={classes.card}>
+        <CardContent>
+          <BattletomeRepository />
         </CardContent>
       </Card>
     </div>

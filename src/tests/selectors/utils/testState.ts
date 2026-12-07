@@ -157,6 +157,7 @@ export const config: IConfigStore = {
   useRailLg: false,
   importReplace: true,
   exportFilename: 'aos-stathammer-army',
+  btRepositoryUrl: '',
   otherPlayerArmy: [],
   activePlayer: 'Self',
   listAnalysisByPlayer: {

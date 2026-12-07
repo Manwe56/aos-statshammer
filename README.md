@@ -18,6 +18,14 @@ No battletomes or named unit profiles are included by default. Create your own u
 an army as a battletome, and import it in Import/Export to use it for list analysis and rankings.
 Your previously saved battletomes remain available.
 
+Alternatively, Settings accepts an optional GitHub repository URL or raw HTTP(S) catalog directory URL.
+GitHub repository URLs use the `main` branch; use a raw directory URL for a different branch or subdirectory.
+For each faction, the importer looks for `<faction>.cat` and `<faction> - Library.cat` XML files in that
+directory. The host must allow browser cross-origin requests and access without credentials; a private
+repository requiring authentication will not work. No repository is configured or contacted by default.
+Loading is manual, reports missing files and parsing warnings, and asks for confirmation before replacing
+saved battletomes. Parsing is approximate: review imported profiles.
+
 <div align="center">
     <a href="https://aos-statshammer.netlify.app/" target="_blank">
         <img width="100%" src="docs/compare.png">

@@ -72,6 +72,7 @@ export interface IConfigStore {
   useRailLg: boolean;
   importReplace: boolean;
   exportFilename: string;
+  btRepositoryUrl: string;
   otherPlayerArmy: IUnit[];
   activePlayer: TPlayerSide;
   /** List-analysis draft text and analysis output keyed by player */

@@ -40,6 +40,7 @@ const INITIAL_STATE: IConfigStore = {
   useRailLg: false,
   importReplace: true,
   exportFilename: 'army',
+  btRepositoryUrl: '',
   otherPlayerArmy: [],
   activePlayer: 'Self',
   listAnalysisByPlayer: createInitialListAnalysisByPlayer(),
@@ -61,6 +62,10 @@ const changeNumSimulations = (state: IConfigStore, action: { payload: { newValue
 const updateExportFilename = (state: IConfigStore, action: { payload: { newName: string } }) => {
   const { newName } = action.payload;
   state.exportFilename = newName;
+};
+
+const updateBtRepositoryUrl = (state: IConfigStore, action: { payload: { url: string } }) => {
+  state.btRepositoryUrl = action.payload.url;
 };
 
 const toggleUseRailLg = (state: IConfigStore) => {
@@ -110,6 +115,7 @@ export const configStore = createSlice({
     toggleUseRailLg,
     toggleImportReplace,
     updateExportFilename,
+    updateBtRepositoryUrl,
     setOtherPlayerArmy,
     setActivePlayer,
     updatePlayerArmyListText,
